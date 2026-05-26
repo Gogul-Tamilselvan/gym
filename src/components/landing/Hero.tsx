@@ -1,5 +1,5 @@
 import { ArrowRight, Flame, HeartPulse, Timer, Dumbbell } from "lucide-react";
-import heroAthlete from "@/assets/hero-athlete.jpg";
+import heroAthlete from "@/assets/hero.jpg";
 
 const stats = [
   { icon: Flame, label: "Calories", value: "1,284", sub: "burned today", className: "top-[18%] left-[2%] md:left-[6%] animate-float" },
@@ -54,7 +54,7 @@ export function Hero() {
 
         {/* Hero composition */}
         <div className="relative mt-16 mx-auto max-w-4xl">
-          <div className="relative aspect-square overflow-hidden rounded-[3rem] bg-surface">
+          <div className="relative aspect-video overflow-hidden rounded-[3rem] bg-surface">
             {/* Massive backdrop word */}
             <div className="pointer-events-none absolute inset-x-0 top-6 text-center font-display text-[18vw] leading-none text-white/[0.04] uppercase select-none">
               Power
