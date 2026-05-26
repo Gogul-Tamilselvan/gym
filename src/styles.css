@@ -135,6 +135,7 @@
     border: 1px solid var(--glass-border);
   }
   .shadow-neon { box-shadow: var(--shadow-neon); }
+  .shadow-elevated { box-shadow: var(--shadow-elevated); }
   .gradient-neon { background: var(--gradient-neon); }
   .radial-neon { background: var(--gradient-radial-neon); }
   .neon-text-glow {
