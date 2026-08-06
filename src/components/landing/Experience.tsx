@@ -1,5 +1,5 @@
 import { Activity, TrendingUp, Zap } from "lucide-react";
-import muscle from "@/assets/program-muscle.jpg";
+import muscle from "@/assets/program-muscle-new.png";
 
 export function Experience() {
   return (

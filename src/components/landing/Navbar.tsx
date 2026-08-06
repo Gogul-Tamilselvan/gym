@@ -33,9 +33,7 @@ export function Navbar() {
         }`}
       >
         <a href="#home" className="flex items-center gap-2">
-          <span className="grid h-8 w-8 place-items-center rounded-full bg-neon text-primary-foreground font-display text-lg">
-            F
-          </span>
+
           <span className="font-display text-2xl tracking-wider">FITUSION</span>
         </a>
 

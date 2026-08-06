@@ -1,9 +1,9 @@
 import { SectionTitle } from "./SectionTitle";
 import rope from "@/assets/gallery-rope.jpg";
-import kettlebell from "@/assets/gallery-kettlebell.jpg";
+import kettlebell from "@/assets/gallery-kettlebell-new.png";
 import pullup from "@/assets/gallery-pullup.jpg";
 import hiit from "@/assets/program-hiit.jpg";
-import cardio from "@/assets/program-cardio.jpg";
+
 
 function Tile({ src, alt, label, className }: { src: string; alt: string; label: string; className?: string }) {
   return (
@@ -35,7 +35,7 @@ export function Gallery() {
           <Tile src={rope} alt="Rope climbing" label="Rope Climb" />
           <Tile src={kettlebell} alt="Kettlebell" label="Functional" />
           <Tile src={hiit} alt="HIIT" label="HIIT" className="col-span-2" />
-          <Tile src={cardio} alt="Cardio" label="Cardio" className="col-span-2" />
+
         </div>
       </div>
     </section>

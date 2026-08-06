@@ -5,7 +5,7 @@ import fatloss from "@/assets/program-fatloss.jpg";
 import hiit from "@/assets/program-hiit.jpg";
 import crossfit from "@/assets/program-crossfit.jpg";
 import cardio from "@/assets/program-cardio.jpg";
-import muscle from "@/assets/program-muscle.jpg";
+import muscle from "@/assets/program-muscle-new.png";
 
 const programs = [
   { img: strength, title: "Strength Training", desc: "Build raw, foundational power with periodized lifts.", tag: "Power" },

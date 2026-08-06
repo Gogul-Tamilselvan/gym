@@ -7,7 +7,7 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-4">
           <div className="md:col-span-1">
             <div className="flex items-center gap-2">
-              <span className="grid h-8 w-8 place-items-center rounded-full bg-neon text-primary-foreground font-display">F</span>
+
               <span className="font-display text-2xl tracking-wider">FITUSION</span>
             </div>
             <p className="mt-4 text-sm text-muted-foreground">
